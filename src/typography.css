@@ -1,0 +1,131 @@
+/* ==========================================================================
+   css-breeze — Typography Scale
+   Modular scale ratio: 1.25 (major third)
+   Base: 1rem = 16px
+   ========================================================================== */
+
+:root {
+  --bz-font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif;
+  --bz-font-serif: Georgia, 'Times New Roman', Times, serif;
+  --bz-font-mono: 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono',
+    'Cascadia Code', Consolas, 'Liberation Mono', monospace;
+
+  --bz-text-xs:   0.75rem;   /* 12px */
+  --bz-text-sm:   0.875rem;  /* 14px */
+  --bz-text-base: 1rem;      /* 16px */
+  --bz-text-lg:   1.125rem;  /* 18px */
+  --bz-text-xl:   1.25rem;   /* 20px */
+  --bz-text-2xl:  1.5rem;    /* 24px */
+  --bz-text-3xl:  1.875rem;  /* 30px */
+  --bz-text-4xl:  2.25rem;   /* 36px */
+  --bz-text-5xl:  3rem;      /* 48px */
+  --bz-text-6xl:  3.75rem;   /* 60px */
+
+  --bz-leading-none:   1;
+  --bz-leading-tight:  1.25;
+  --bz-leading-normal: 1.6;
+  --bz-leading-relaxed: 1.75;
+  --bz-leading-loose:  2;
+
+  --bz-tracking-tight:  -0.025em;
+  --bz-tracking-normal:  0;
+  --bz-tracking-wide:   0.025em;
+  --bz-tracking-wider:  0.05em;
+}
+
+body {
+  font-family: var(--bz-font-sans);
+  font-size: var(--bz-text-base);
+  line-height: var(--bz-leading-normal);
+  color: var(--bz-text-primary);
+  background-color: var(--bz-bg-primary);
+}
+
+/* Headings */
+h1, .h1 { font-size: var(--bz-text-4xl); line-height: var(--bz-leading-tight); font-weight: 700; }
+h2, .h2 { font-size: var(--bz-text-3xl); line-height: var(--bz-leading-tight); font-weight: 700; }
+h3, .h3 { font-size: var(--bz-text-2xl); line-height: var(--bz-leading-tight); font-weight: 600; }
+h4, .h4 { font-size: var(--bz-text-xl); line-height: var(--bz-leading-tight); font-weight: 600; }
+h5, .h5 { font-size: var(--bz-text-lg); line-height: var(--bz-leading-tight); font-weight: 600; }
+h6, .h6 { font-size: var(--bz-text-base); line-height: var(--bz-leading-tight); font-weight: 600; }
+
+/* Display sizes */
+.display-1 { font-size: var(--bz-text-6xl); line-height: var(--bz-leading-none); font-weight: 800; }
+.display-2 { font-size: var(--bz-text-5xl); line-height: var(--bz-leading-none); font-weight: 800; }
+.display-3 { font-size: var(--bz-text-4xl); line-height: var(--bz-leading-tight); font-weight: 700; }
+
+/* Font size utilities */
+.text-xs    { font-size: var(--bz-text-xs); }
+.text-sm    { font-size: var(--bz-text-sm); }
+.text-base  { font-size: var(--bz-text-base); }
+.text-lg    { font-size: var(--bz-text-lg); }
+.text-xl    { font-size: var(--bz-text-xl); }
+.text-2xl   { font-size: var(--bz-text-2xl); }
+.text-3xl   { font-size: var(--bz-text-3xl); }
+.text-4xl   { font-size: var(--bz-text-4xl); }
+.text-5xl   { font-size: var(--bz-text-5xl); }
+.text-6xl   { font-size: var(--bz-text-6xl); }
+
+/* Font weight */
+.font-thin      { font-weight: 100; }
+.font-light     { font-weight: 300; }
+.font-normal    { font-weight: 400; }
+.font-medium    { font-weight: 500; }
+.font-semibold  { font-weight: 600; }
+.font-bold      { font-weight: 700; }
+.font-extrabold { font-weight: 800; }
+.font-black     { font-weight: 900; }
+
+/* Line height */
+.leading-none    { line-height: var(--bz-leading-none); }
+.leading-tight   { line-height: var(--bz-leading-tight); }
+.leading-normal  { line-height: var(--bz-leading-normal); }
+.leading-relaxed { line-height: var(--bz-leading-relaxed); }
+.leading-loose   { line-height: var(--bz-leading-loose); }
+
+/* Text alignment */
+.text-left    { text-align: left; }
+.text-center  { text-align: center; }
+.text-right   { text-align: right; }
+.text-justify { text-align: justify; }
+
+/* Text transform */
+.uppercase    { text-transform: uppercase; }
+.lowercase    { text-transform: lowercase; }
+.capitalize   { text-transform: capitalize; }
+.normal-case  { text-transform: none; }
+
+/* Text decoration */
+.underline    { text-decoration: underline; }
+.line-through { text-decoration: line-through; }
+.no-underline { text-decoration: none; }
+
+/* Letter spacing */
+.tracking-tight  { letter-spacing: var(--bz-tracking-tight); }
+.tracking-normal { letter-spacing: var(--bz-tracking-normal); }
+.tracking-wide   { letter-spacing: var(--bz-tracking-wide); }
+.tracking-wider  { letter-spacing: var(--bz-tracking-wider); }
+
+/* Font family */
+.font-sans  { font-family: var(--bz-font-sans); }
+.font-serif { font-family: var(--bz-font-serif); }
+.font-mono  { font-family: var(--bz-font-mono); }
+
+/* Truncation */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-clip {
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+}
+
+/* Word break */
+.break-normal { word-break: normal; overflow-wrap: normal; }
+.break-words  { overflow-wrap: break-word; }
+.break-all    { word-break: break-all; }

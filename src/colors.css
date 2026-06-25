@@ -1,0 +1,155 @@
+/* ==========================================================================
+   css-breeze — Dark Color Palette
+   A carefully curated dark theme palette with semantic color tokens.
+   ========================================================================== */
+
+:root {
+  /* ---- Core Palette (Dark) ---- */
+
+  /* Background */
+  --bz-bg-primary:       #0f1117;
+  --bz-bg-secondary:     #1a1d27;
+  --bz-bg-tertiary:      #252836;
+  --bz-bg-elevated:      #2d3142;
+  --bz-bg-inset:         #08090e;
+
+  /* Text */
+  --bz-text-primary:     #e8eaed;
+  --bz-text-secondary:   #9aa0a6;
+  --bz-text-tertiary:    #5f6368;
+  --bz-text-disabled:    #3c4043;
+  --bz-text-inverse:     #0f1117;
+
+  /* Borders */
+  --bz-border-default:   #2d3142;
+  --bz-border-light:     #353849;
+  --bz-border-focus:     #7c8aff;
+
+  /* ---- Brand / Accent Colors ---- */
+
+  /* Blue */
+  --bz-blue-50:   #e8eaff;
+  --bz-blue-100:  #c5c9ff;
+  --bz-blue-200:  #a2a9ff;
+  --bz-blue-300:  #7c8aff;
+  --bz-blue-400:  #5c6cff;
+  --bz-blue-500:  #4a5aff;
+  --bz-blue-600:  #3a48cc;
+  --bz-blue-700:  #2c3699;
+  --bz-blue-800:  #1e2566;
+  --bz-blue-900:  #101333;
+
+  /* Green */
+  --bz-green-50:  #e6f7e6;
+  --bz-green-100: #b3e6b3;
+  --bz-green-200: #80d480;
+  --bz-green-300: #4dc34d;
+  --bz-green-400: #26b526;
+  --bz-green-500: #1a9e1a;
+  --bz-green-600: #158015;
+  --bz-green-700: #106210;
+  --bz-green-800: #0a430a;
+  --bz-green-900: #052505;
+
+  /* Red */
+  --bz-red-50:   #fce8e8;
+  --bz-red-100:  #f7bfbf;
+  --bz-red-200:  #f29696;
+  --bz-red-300:  #ed6d6d;
+  --bz-red-400:  #e94444;
+  --bz-red-500:  #d93030;
+  --bz-red-600:  #ad2626;
+  --bz-red-700:  #821d1d;
+  --bz-red-800:  #571313;
+  --bz-red-900:  #2b0a0a;
+
+  /* Yellow / Orange */
+  --bz-yellow-50:  #fef7e0;
+  --bz-yellow-100: #fdebb3;
+  --bz-yellow-200: #fcdf86;
+  --bz-yellow-300: #fbd359;
+  --bz-yellow-400: #f9c72c;
+  --bz-yellow-500: #f9ab00;
+  --bz-yellow-600: #c78900;
+  --bz-yellow-700: #956700;
+  --bz-yellow-800: #644500;
+  --bz-yellow-900: #322200;
+
+  /* Purple */
+  --bz-purple-50:  #f0e6ff;
+  --bz-purple-100: #d6b8ff;
+  --bz-purple-200: #bb8aff;
+  --bz-purple-300: #a05cff;
+  --bz-purple-400: #8a3cff;
+  --bz-purple-500: #7529e6;
+  --bz-purple-600: #5e21b8;
+  --bz-purple-700: #46198a;
+  --bz-purple-800: #2f125c;
+  --bz-purple-900: #170a2e;
+
+  /* Teal */
+  --bz-teal-50:   #e0f5f5;
+  --bz-teal-100:  #a8e0e0;
+  --bz-teal-200:  #70cccc;
+  --bz-teal-300:  #38b8b8;
+  --bz-teal-400:  #00a8a8;
+  --bz-teal-500:  #008f8f;
+  --bz-teal-600:  #007272;
+  --bz-teal-700:  #005555;
+  --bz-teal-800:  #003838;
+  --bz-teal-900:  #001c1c;
+
+  /* Gray (for subtle variations) */
+  --bz-gray-50:   #f1f3f4;
+  --bz-gray-100:  #dadce0;
+  --bz-gray-200:  #bdc1c6;
+  --bz-gray-300:  #9aa0a6;
+  --bz-gray-400:  #80868b;
+  --bz-gray-500:  #5f6368;
+  --bz-gray-600:  #4a4d52;
+  --bz-gray-700:  #35383d;
+  --bz-gray-800:  #202124;
+  --bz-gray-900:  #171717;
+
+  /* ---- Semantic Colors ---- */
+  --bz-primary:       var(--bz-blue-300);
+  --bz-primary-hover: var(--bz-blue-200);
+  --bz-success:       var(--bz-green-300);
+  --bz-warning:       var(--bz-yellow-300);
+  --bz-danger:        var(--bz-red-300);
+  --bz-info:          var(--bz-teal-300);
+}
+
+/* Background utility classes */
+.bg-primary       { background-color: var(--bz-bg-primary); }
+.bg-secondary     { background-color: var(--bz-bg-secondary); }
+.bg-tertiary      { background-color: var(--bz-bg-tertiary); }
+.bg-elevated      { background-color: var(--bz-bg-elevated); }
+.bg-inset         { background-color: var(--bz-bg-inset); }
+
+/* Text color utility classes */
+.text-primary     { color: var(--bz-text-primary); }
+.text-secondary   { color: var(--bz-text-secondary); }
+.text-tertiary    { color: var(--bz-text-tertiary); }
+.text-disabled    { color: var(--bz-text-disabled); }
+.text-inverse     { color: var(--bz-text-inverse); }
+
+/* Brand color utilities */
+.text-blue    { color: var(--bz-blue-300); }
+.text-green   { color: var(--bz-green-300); }
+.text-red     { color: var(--bz-red-300); }
+.text-yellow  { color: var(--bz-yellow-300); }
+.text-purple  { color: var(--bz-purple-300); }
+.text-teal    { color: var(--bz-teal-300); }
+
+.bg-blue    { background-color: var(--bz-blue-300); }
+.bg-green   { background-color: var(--bz-green-300); }
+.bg-red     { background-color: var(--bz-red-300); }
+.bg-yellow  { background-color: var(--bz-yellow-300); }
+.bg-purple  { background-color: var(--bz-purple-300); }
+.bg-teal    { background-color: var(--bz-teal-300); }
+
+/* Border color utilities */
+.border-default { border-color: var(--bz-border-default); }
+.border-light   { border-color: var(--bz-border-light); }
+.border-focus   { border-color: var(--bz-border-focus); }
