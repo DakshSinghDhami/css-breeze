@@ -1,0 +1,36 @@
+{
+  "name": "css-breeze",
+  "version": "1.0.0",
+  "description": "A minimal CSS framework (~5KB) with utility classes — like Tailwind but tiny",
+  "main": "dist/css-breeze.css",
+  "unpkg": "dist/css-breeze.min.css",
+  "style": "dist/css-breeze.css",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "cat src/reset.css src/grid.css src/flex.css src/spacing.css src/typography.css src/colors.css src/components.css src/utilities.css src/index.css > dist/css-breeze.css && cp dist/css-breeze.css dist/css-breeze.min.css",
+    "prebuild": "mkdir -p dist",
+    "prepublishOnly": "npm run build",
+    "test": "echo 'No tests yet'"
+  },
+  "keywords": [
+    "css",
+    "framework",
+    "utility-classes",
+    "minimal",
+    "responsive",
+    "dark-theme"
+  ],
+  "author": "Daksh Singh Dhami",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DakshSinghDhami/css-breeze.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DakshSinghDhami/css-breeze/issues"
+  },
+  "homepage": "https://github.com/DakshSinghDhami/css-breeze#readme"
+}
